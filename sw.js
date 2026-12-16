@@ -1,8 +1,8 @@
-var VER = '20261215-4848b3df';
+var VER = '20261216-5e8f2c92';
 var SHELL = 'twss-shell-' + VER;
 var DATA = 'twss-data';
 var PRE = ['./', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
-var DAYS = ["history/20261215.json", "history/20261214.json", "history/20261211.json", "history/20261210.json", "history/20261209.json"];
+var DAYS = ["history/20261216.json", "history/20261215.json", "history/20261214.json", "history/20261211.json", "history/20261210.json"];
 function warm(name, list) {
   return caches.open(name).then(function (c) {
     return Promise.all(list.map(function (u) { return c.add(new Request(u, { cache: 'reload' })).catch(function () { }); }));
